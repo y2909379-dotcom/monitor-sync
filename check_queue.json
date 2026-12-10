@@ -1,1 +1,14 @@
-{"queue":[],"updated_at":"2026-12-11T03:00:00+08:00"}
+{
+  "updated_at": "2026-12-11T03:00:42+08:00",
+  "queue": [
+    {
+      "platform": "淘宝",
+      "itemId": "827942607255",
+      "title": "跪椅跪姿椅正姿跪坐椅坐姿矫正椅电脑椅跪式椅子人体工学矫姿椅",
+      "url": "https://item.taobao.com/item.htm?id=827942607255",
+      "added_at": "2026-12-11T03:00:42+08:00",
+      "status": "pending",
+      "attempts": 0
+    }
+  ]
+}
